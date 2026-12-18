@@ -153,3 +153,7 @@ Console.WriteLine(cache.GetCacheDate());
 
 ![https://ithelp.ithome.com.tw/upload/images/20180209/20096630BB4lN2NYOW.png](https://ithelp.ithome.com.tw/upload/images/20180209/20096630BB4lN2NYOW.png)
 
+
+##相關文章
+
+-[Blog post](https://isdaniel.github.io/awesomeproxy-net/)
